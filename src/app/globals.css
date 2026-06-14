@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+}
+
+html{
+  height:100%;
+}
+
+body{
+  min-height:100vh;
+  background:#f8fafc;
+  color:#334155;
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.5;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+button{
+  cursor:pointer;
+}
+
+input,
+select,
+button,
+textarea{
+  font:inherit;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th,
+td{
+  padding:12px;
+  text-align:left;
+}
